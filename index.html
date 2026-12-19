@@ -16,19 +16,25 @@
 <body>
 
 <h1>Privacy Policy - RetroGameDev VR</h1>
-<p class="updated">Last updated: October 2, 2026</p>
+<p class="updated">Last updated: December 19, 2026</p>
 
 <p>This Privacy Policy explains how the RetroGameDev VR application ("the app", "we", "us")
 handles information. The app is developed and published by RetroGameDev. We have designed
 the app to keep your data on your own device wherever possible.</p>
 
 <h2>The short version</h2>
-<p>RetroGameDev VR does not transmit, sell, or share any personal information about you.
+<p>RetroGameDev VR does not sell personal information about you, and none of it ever reaches us.
 We have no servers that receive your data, no analytics, no advertising, no tracking, and no user
-accounts. Everything you create or load stays on your headset. The one category of personal data the
-app does process is your Meta user ID and your add-on purchase status, read on your headset through Meta's
-platform services to unlock and deliver add-on content you have bought. This is described in full under
-"Data accessed through Meta platform services" below, together with how to have it deleted.</p>
+accounts. Everything you create or load stays on your headset. The app processes two kinds of personal data:</p>
+<ul>
+  <li>Your Meta user ID and add-on purchase status, read on your headset through Meta's platform services to
+      unlock and deliver add-on content you have bought.</li>
+  <li>Only if you choose to play with a friend in the optional two-player mode: your Meta username and user ID,
+      your voice, and the game you are playing are sent to the other player's headset, and Epic Games' online
+      services are used to connect the two headsets.</li>
+</ul>
+<p>Both are described in full below ("Two-player mode" and "Data accessed through Meta platform services"),
+together with how to have the data deleted.</p>
 
 <h2>Information stored on your device</h2>
 <p>The app stores the following only on your Meta Quest headset, never transmitted to us:</p>
@@ -41,7 +47,8 @@ platform services to unlock and deliver add-on content you have bought. This is 
 <p>This data is removed if you uninstall the app, subject to the platform's standard behaviour.</p>
 
 <h2>Network connections</h2>
-<p>The app makes a limited number of network connections, none of which send personal information about you:</p>
+<p>The app makes a limited number of network connections. Apart from the optional two-player mode (described in
+its own section below), none of them send personal information about you:</p>
 <ul>
   <li><strong>Optional emulator core downloads.</strong> If you choose to download an emulator core, the app
       requests the file from our public software repository hosted on GitHub. This is a standard file download.
@@ -52,13 +59,41 @@ platform services to unlock and deliver add-on content you have bought. This is 
       your home computer). This connection stays within your local network and does not reach us or any third party.</li>
 </ul>
 
+<h2>Two-player mode</h2>
+<p>The app has an optional mode in which you play a game together with a friend who also owns the app. One
+player (the host) shows a short code, the other player enters it, and the host accepts or declines them. The
+host's headset runs the game and sends it to the other player's headset. Nothing in this section happens unless
+you open the two-player screen.</p>
+<ul>
+  <li><strong>Connecting the headsets (Epic Online Services).</strong> To find each other by code and connect,
+      the two headsets use Epic Online Services, a free online service provided by Epic Games, Inc. The app signs
+      in to it with an anonymous identifier created for your device: it is not linked to your Meta account and you
+      do not need an Epic account. Epic receives that identifier, your device type, your IP address and the game
+      code while the two-player screen is open. The headsets then connect directly to each other where possible,
+      or through Epic's relay servers where a direct connection is not possible. Epic processes this data under the
+      <a href="https://legal.epicgames.com/epicgames/privacy-policy">Epic Games Privacy Policy</a>.</li>
+  <li><strong>What the two headsets exchange.</strong> The host's headset sends the game's picture and sound;
+      the other player's headset sends their controller input. While the two players are connected, each
+      player's voice (from the headset microphone) is sent to the other player, and each player can mute their
+      microphone. Each player's Meta username is sent to the other player so it can be shown on screen (for
+      example in the host's accept or decline prompt), and the joining player's Meta user ID is sent to the host's
+      headset so the host's block list can be checked (see below).</li>
+  <li><strong>Storage.</strong> None of this is stored: the picture, sound, voice, input, username and user ID
+      are used only while the session lasts and are not written to disk, recorded, or sent to us. The anonymous
+      Epic identifier is kept on your headset so the app can sign in again next time.</li>
+</ul>
+<p>You are only connected to the person whose code you entered, or whom you accepted as host. Either player can
+leave at any time, which ends the connection.</p>
+
 <h2>Analytics, advertising, and tracking</h2>
-<p>The app contains no analytics, no advertising, no third-party tracking SDKs, and no crash-reporting that
-sends data to us.</p>
+<p>The app contains no analytics, no advertising, no tracking, and no crash-reporting that sends data to us. The
+only third-party software development kits it uses are Meta's Platform SDK and, for the two-player mode, Epic
+Online Services, used only as described in this policy.</p>
 
 <h2>Data sharing and sale</h2>
-<p>We do not share, sell, rent, or trade any user information. The only personal data the app processes
-(described in the next section) is exchanged between your headset and Meta's own services and never reaches us.</p>
+<p>We do not sell, rent, or trade any user information. The personal data the app processes is exchanged
+only between your headset and Meta's own services, and, in the two-player mode, with the other player's headset
+and Epic Online Services as described above. None of it reaches us.</p>
 
 <h2>Data accessed through Meta platform services</h2>
 <p>RetroGameDev VR is distributed through the Meta Horizon Store. Your purchase, your Meta account, and your
@@ -68,10 +103,20 @@ control.</p>
 <ul>
   <li><strong>Meta user ID.</strong> The identifier of the Meta account signed in on the headset.
       <em>What it is used for:</em> to ask Meta's services which add-on content packs (such as the Arcade Room) that
-      account has purchased, so the content can be unlocked and delivered. <em>How it is collected:</em> the app
-      requests it from the Meta Platform SDK when it runs that query. <em>Storage:</em> it is used in memory for the
-      duration of the query only. The app does not write it to disk, and it is never transmitted to us or to anyone
-      other than Meta.</li>
+      account has purchased, so the content can be unlocked and delivered; and, in the two-player mode, so the host's
+      headset can check the joining player against the host's block list. <em>How it is collected:</em> the app
+      requests it from the Meta Platform SDK when it needs it. <em>Storage:</em> it is used in memory only. The app
+      does not write it to disk, and it is never transmitted to us. In the two-player mode the joining player's user ID
+      is sent to the host's headset for the block list check and discarded when the session ends.</li>
+  <li><strong>Meta username.</strong> The display name of the Meta account signed in on the headset (not your
+      profile photo). <em>What it is used for:</em> in the two-player mode only, to show each player the other
+      player's name, so the host can see who is asking to join before accepting. <em>How it is collected:</em>
+      requested from the Meta Platform SDK when you open the two-player screen. <em>Storage:</em> used in memory for
+      the session only, never written to disk or sent to us.</li>
+  <li><strong>Blocked users.</strong> The list of people you have blocked on the Meta platform. <em>What it is used
+      for:</em> in the two-player mode only, so a person you have blocked cannot join your game. <em>How it is
+      collected:</em> requested from the Meta Platform SDK by the host's headset when someone asks to join.
+      <em>Storage:</em> checked in memory only, never written to disk or sent to anyone.</li>
   <li><strong>Add-on purchase status.</strong> Which add-on content packs your Meta account has purchased, and
       whether an add-on's download file is installed on the headset. <em>What it is used for:</em> to unlock add-on
       content you have purchased, to download that content to your headset from Meta's servers, and to refuse add-on
@@ -84,21 +129,25 @@ control.</p>
 entitlement check). That check is performed entirely by Meta's platform software on the headset; it does not use
 or expose your user ID to the app, and the app receives only a yes or no answer.</p>
 <p>This data is used solely for the purposes above. It is not used for analytics, advertising, profiling, or any
-other purpose, and it is not combined with any other data. It is retained on your headset only, until you uninstall
-the app or request its deletion as described below. Meta's handling of your account and purchase records is
+other purpose, and it is not combined with any other data. Apart from the add-on ownership record, none of it is
+kept on your headset after use. Meta's handling of your account and purchase records is
 governed by Meta's privacy policy.</p>
 
 <h2>Deleting your data</h2>
 <p>You can delete all data the app holds about you at any time:</p>
 <ul>
   <li><strong>On the headset:</strong> uninstalling RetroGameDev VR removes everything the app has stored, including
-      your projects, settings, and the add-on ownership record described above. Within the app, the ownership record
+      your projects, settings, the add-on ownership record and the anonymous Epic Online Services identifier
+      described above. Within the app, the ownership record
       is also removed when you clear the app's storage from the headset's Settings.</li>
   <li><strong>By request:</strong> email <a href="mailto:contact@retrogamedev.com">contact@retrogamedev.com</a> with
       "Data deletion request" in the subject line. Because we hold no personal data on any server, we will confirm this
       in writing within 30 days and help you remove any on-device data if needed.</li>
   <li><strong>Your Meta account and purchase history</strong> are held by Meta, not by us, and are managed through your
       Meta account settings under Meta's privacy policy.</li>
+  <li><strong>Data held by Epic Games</strong> for the two-player mode (the anonymous identifier and connection
+      records described above) is held by Epic under the Epic Games Privacy Policy. You can make requests about it to
+      Epic directly, or email us and we will help.</li>
 </ul>
 
 <h2>Children's privacy</h2>
